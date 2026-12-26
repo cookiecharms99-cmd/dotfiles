@@ -86,7 +86,7 @@ get_rainbow_prompt() {
 	# ~~~ Prompt Assembly!! ~~~
 	#-------------------------
 
-	PS1="\[\e[1;${color}m\]♡♡ ${FACE} jonjon ☾.°˖✧\[\e[0m\]  "
+	PS1="\[\e[1;${color}m\]♡♡ ${FACE} \u@\h ☾.°˖✧\[\e[0m\]  "
         PS1+="\[\e[1;37m\]\w\[\e[0m\]"
         PS1+="${git_info}${venv_info}"
         PS1+="\n\[\e[1;${color}m\]$\[\e[0m\] "
